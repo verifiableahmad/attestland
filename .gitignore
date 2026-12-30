@@ -10,6 +10,8 @@ __pycache__/
 !*.tfvars.example
 clab-*/
 /out/
+# Throwaway trial code; results go to docs/results.
+/scratch/
 /bin/
 .env
 secrets/
